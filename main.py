@@ -14,10 +14,10 @@ def main():
             print("Raça: ", cachorrosLista[opcao - 1])
             print("Peso: ", cachorros[cachorrosLista[opcao -1]])
             print("Valor do banho: R$ ", caclularBanho(cachorros[cachorrosLista[opcao - 1]]))
-            mostrarMenu()
+            opcao = mostrarMenu()
         else:
             print("Opção inválida, tente novamente.")
-            mostrarMenu()
+            opcao = mostrarMenu()
     
     print("Obrigado por usar nosso sistema, até mais!")
     
